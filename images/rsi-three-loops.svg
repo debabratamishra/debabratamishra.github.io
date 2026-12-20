@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="100%" height="auto" font-family="Arial, Helvetica, sans-serif">
+  <rect width="920" height="400" fill="white"/>
+  <text x="30" y="42" font-size="19" font-weight="bold" fill="#222222">Three papers, three depths</text>
+  <text x="30" y="66" font-size="13" fill="#555555">Each one lets the model write a part of its own improvement loop. Each one also keeps an outside check.</text>
+
+  <g font-size="13" fill="#222222">
+    <rect x="30" y="90" width="273" height="280" fill="white" stroke="#D5D8DC"/>
+    <rect x="30" y="90" width="273" height="6" fill="#2E6DA4"/>
+    <text x="50" y="130" font-size="17" font-weight="bold">DRACO</text>
+    <text x="50" y="154" fill="#555555">Writes the reward</text>
+    <text x="50" y="192">Dynamic rubrics, plus credit</text>
+    <text x="50" y="214">routed to individual steps.</text>
+    <text x="50" y="252" font-weight="bold" fill="#2E6DA4">AppWorld: 69.4 to 85.3</text>
+    <text x="50" y="274" fill="#555555">No verifier used in training.</text>
+    <text x="50" y="296" fill="#555555">Self-judge version: 81.1</text>
+    <line x1="50" y1="318" x2="283" y2="318" stroke="#D5D8DC"/>
+    <text x="50" y="342" font-size="11" font-weight="bold" fill="#555555">OUTSIDE CHECK</text>
+    <text x="50" y="362">The judge</text>
+
+    <rect x="323" y="90" width="273" height="280" fill="white" stroke="#D5D8DC"/>
+    <rect x="323" y="90" width="273" height="6" fill="#2E8B57"/>
+    <text x="343" y="130" font-size="17" font-weight="bold">LoopRPT</text>
+    <text x="343" y="154" fill="#555555">Trains its latent reasoning</text>
+    <text x="343" y="192">Rewards for each latent step,</text>
+    <text x="343" y="214">with an EMA teacher as reference.</text>
+    <text x="343" y="252" font-weight="bold" fill="#2E8B57">Latent steps: 3.51 to 2.28</text>
+    <text x="343" y="274" fill="#555555">GSM8K: 81.76 to 85.36</text>
+    <text x="343" y="296" fill="#555555">Ouro-2.6B</text>
+    <line x1="343" y1="318" x2="576" y2="318" stroke="#D5D8DC"/>
+    <text x="343" y="342" font-size="11" font-weight="bold" fill="#555555">OUTSIDE CHECK</text>
+    <text x="343" y="362">The training text</text>
+
+    <rect x="616" y="90" width="273" height="280" fill="white" stroke="#D5D8DC"/>
+    <rect x="616" y="90" width="273" height="6" fill="#C96A1B"/>
+    <text x="636" y="130" font-size="17" font-weight="bold">SELFWRITE</text>
+    <text x="636" y="154" fill="#555555">Writes its own weight edits</text>
+    <text x="636" y="192">Programs that build low-rank</text>
+    <text x="636" y="214">edits. No gradient step.</text>
+    <text x="636" y="252" font-weight="bold" fill="#C96A1B">Gate score: 73.95 to 76.45</text>
+    <text x="636" y="274" fill="#555555">Five generations.</text>
+    <text x="636" y="296" fill="#555555">Held-out test: 76.30 to 77.75</text>
+    <line x1="636" y1="318" x2="869" y2="318" stroke="#D5D8DC"/>
+    <text x="636" y="342" font-size="11" font-weight="bold" fill="#555555">OUTSIDE CHECK</text>
+    <text x="636" y="362">A hidden test set</text>
+  </g>
+</svg>
