@@ -1,28 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 560" width="100%" height="auto" font-family="Arial, Helvetica, sans-serif">
-  <rect width="920" height="560" fill="white"/>
-  <text x="150" y="42" font-size="19" font-weight="bold" fill="#222222">A possible RSI stack</text>
-  <text x="150" y="66" font-size="13" fill="#555555">The model can do more of the work as you go up the stack. The bottom layer stays outside its control.</text>
-  <rect x="150" y="96" width="620" height="58" fill="white" stroke="#D5D8DC"/>
-  <rect x="150" y="96" width="6" height="58" fill="#34495E"/>
-  <text x="178" y="132" font-size="15" font-weight="bold" fill="#222222">5. Weight editor</text>
-  <text x="470" y="132" font-size="13" fill="#555555">SELFWRITE style low-rank edits, written by the model</text>
-  <rect x="150" y="164" width="620" height="58" fill="white" stroke="#D5D8DC"/>
-  <rect x="150" y="164" width="6" height="58" fill="#2E8B57"/>
-  <text x="178" y="200" font-size="15" font-weight="bold" fill="#222222">4. Latent trainer</text>
-  <text x="470" y="200" font-size="13" fill="#555555">LoopRPT style rewards inside the forward pass</text>
-  <rect x="150" y="232" width="620" height="58" fill="white" stroke="#D5D8DC"/>
-  <rect x="150" y="232" width="6" height="58" fill="#2E6DA4"/>
-  <text x="178" y="268" font-size="15" font-weight="bold" fill="#222222">3. Rubric and credit engine</text>
-  <text x="470" y="268" font-size="13" fill="#555555">DRACO style criteria, credit routed to steps</text>
-  <rect x="150" y="300" width="620" height="58" fill="white" stroke="#D5D8DC"/>
-  <rect x="150" y="300" width="6" height="58" fill="#7D5BA6"/>
-  <text x="178" y="336" font-size="15" font-weight="bold" fill="#222222">2. Task proposer</text>
-  <text x="470" y="336" font-size="13" fill="#555555">New tasks near the edge of current ability</text>
-  <rect x="150" y="368" width="620" height="58" fill="white" stroke="#D5D8DC"/>
-  <rect x="150" y="368" width="6" height="58" fill="#B03A2E"/>
-  <text x="178" y="404" font-size="15" font-weight="bold" fill="#222222">1. Grounding</text>
-  <text x="470" y="404" font-size="13" fill="#555555">Verifiers, executors, environments, real data</text>
-  <rect x="150" y="446" width="620" height="66" fill="#F8F9FA" stroke="#B03A2E"/>
-  <text x="178" y="474" font-size="15" font-weight="bold" fill="#B03A2E">Held by humans</text>
-  <text x="178" y="498" font-size="13" fill="#555555">Acceptance tests, archive, rollback, safety checks each generation</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 600" width="100%" height="auto" font-family="Arial, Helvetica, sans-serif">
+  <rect width="920" height="600" fill="white"/>
+  <text x="110" y="42" font-size="19" font-weight="bold" fill="#222222">A possible RSI stack</text>
+  <text x="110" y="66" font-size="13" fill="#555555">The model can do more of the work as you go up the stack. The bottom layer stays outside its control.</text>
+  <rect x="110" y="96" width="700" height="64" fill="white" stroke="#D5D8DC"/>
+  <rect x="110" y="96" width="6" height="64" fill="#34495E"/>
+  <text x="140" y="124" font-size="15" font-weight="bold" fill="#222222">5. Weight editor</text>
+  <text x="140" y="146" font-size="13" fill="#555555">SELFWRITE style low-rank edits, written by the model</text>
+  <rect x="110" y="170" width="700" height="64" fill="white" stroke="#D5D8DC"/>
+  <rect x="110" y="170" width="6" height="64" fill="#2E8B57"/>
+  <text x="140" y="198" font-size="15" font-weight="bold" fill="#222222">4. Latent trainer</text>
+  <text x="140" y="220" font-size="13" fill="#555555">LoopRPT style rewards inside the forward pass</text>
+  <rect x="110" y="244" width="700" height="64" fill="white" stroke="#D5D8DC"/>
+  <rect x="110" y="244" width="6" height="64" fill="#2E6DA4"/>
+  <text x="140" y="272" font-size="15" font-weight="bold" fill="#222222">3. Rubric and credit engine</text>
+  <text x="140" y="294" font-size="13" fill="#555555">DRACO style criteria, credit routed to steps</text>
+  <rect x="110" y="318" width="700" height="64" fill="white" stroke="#D5D8DC"/>
+  <rect x="110" y="318" width="6" height="64" fill="#7D5BA6"/>
+  <text x="140" y="346" font-size="15" font-weight="bold" fill="#222222">2. Task proposer</text>
+  <text x="140" y="368" font-size="13" fill="#555555">New tasks near the edge of current ability</text>
+  <rect x="110" y="392" width="700" height="64" fill="white" stroke="#D5D8DC"/>
+  <rect x="110" y="392" width="6" height="64" fill="#B03A2E"/>
+  <text x="140" y="420" font-size="15" font-weight="bold" fill="#222222">1. Grounding</text>
+  <text x="140" y="442" font-size="13" fill="#555555">Verifiers, executors, environments, real data</text>
+  <rect x="110" y="476" width="700" height="66" fill="#F8F9FA" stroke="#B03A2E"/>
+  <text x="140" y="504" font-size="15" font-weight="bold" fill="#B03A2E">Held by humans</text>
+  <text x="140" y="528" font-size="13" fill="#555555">Acceptance tests, archive, rollback, safety checks each generation</text>
 </svg>

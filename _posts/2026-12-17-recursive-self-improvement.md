@@ -47,6 +47,8 @@ The next model comes from applying an update $U$ to the current model, using dat
 
 There is also a stronger test, and I think it is the one that matters. A loop is only really recursive if the improved model is also a better improver. A better judge. A better editor. A model that scores higher but has become worse at judging its own work has not closed the loop. It has just had a good training run.
 
+A note on scope. When Anthropic talks about recursive self-improvement, it mostly means the lab-level loop: Claude writes most of Anthropic's code, runs experiments, and speeds up the work of building the next Claude, with human judgement about goals as the remaining gap <sup><a href="#refs-anthropic-institute">[15]</a></sup> <sup><a href="#refs-anthropic-wp">[16]</a></sup>. That is real, and it matters. This article is about the other end of the same idea, the loop closing inside the model itself: its reward, its reasoning process, and eventually its weights. The two loops will meet eventually. For now they are worth keeping apart, because they fail in different ways.
+
 <figure style="text-align: center; margin: 1.5em 0; display: flex; justify-content: center; flex-wrap: wrap;">
   <img src="{{ site.baseurl }}/images/rsi-three-loops.svg" alt="Three cards comparing DRACO, LoopRPT and SELFWRITE: what each model writes, its headline result, and the outside check it still relies on" style="max-width: 95%; height: auto;">
   <figcaption style="font-style: italic; font-size: 0.9em; margin-top: 0.5em; color: #555;">Figure 1: The three papers. Each model writes a different part of the loop, and each still answers to something outside itself.</figcaption>
@@ -79,7 +81,7 @@ The three papers did not come out of nowhere. A short history makes their contri
 For contrast, the **Darwin Gödel Machine** <sup><a href="#refs-dgm">[8]</a></sup> rewrites its own agent code with the weights frozen, taking SWE-bench from 20.0% to 50.0%. Impressive, but scaffold-level. This article is about the loop reaching the model itself.
 
 <figure style="text-align: center; margin: 1.5em 0; display: flex; justify-content: center; flex-wrap: wrap;">
-  <img src="{{ site.baseurl }}/images/rsi-hard-numbers.png" alt="Three panels: DRACO AppWorld scores for base, GRPO with ground truth, DRACO self-judge and DRACO frontier judge; SELFWRITE gate score across five generations with a held-out test marker; LoopRPT latent steps and GSM8K before and after" style="max-width: 98%; height: auto;">
+  <img src="{{ site.baseurl }}/images/rsi-hard-numbers.png" alt="Three panels: DRACO AppWorld task goal completion by training setup; SELFWRITE gate accuracy across five generations with a held-out test marker; LoopRPT accuracy before and after on GSM8K, HumanEval+, MBPP+ and BBH" style="max-width: 98%; height: auto;">
   <figcaption style="font-style: italic; font-size: 0.9em; margin-top: 0.5em; color: #555;">Figure 2: The headline numbers from the three papers.</figcaption>
 </figure>
 
@@ -495,3 +497,9 @@ What would you let your model write first: its data, its reward, or its weights?
 
 <div id="refs-rest"></div>
 <sup>[14]</sup> Gulcehre, C. et al. Reinforced Self-Training (ReST) for Language Modeling. arXiv:2308.08998, 2023. <a href="https://arxiv.org/abs/2308.08998">https://arxiv.org/abs/2308.08998</a>
+
+<div id="refs-anthropic-institute"></div>
+<sup>[15]</sup> Anthropic Institute. When AI Builds Itself. Anthropic, 2026. <a href="https://www.anthropic.com/institute/recursive-self-improvement">https://www.anthropic.com/institute/recursive-self-improvement</a>
+
+<div id="refs-anthropic-wp"></div>
+<sup>[16]</sup> Jones, C. I. et al. Recursive Self-Improvement and the Pace of AI Progress. The Anthropic Institute Working Paper 2026-04, December 2026. <a href="https://www.anthropic.com/research/working-papers/2026-04">https://www.anthropic.com/research/working-papers/2026-04</a>
